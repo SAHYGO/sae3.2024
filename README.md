@@ -1,0 +1,38 @@
+# Modules Réseaux : SAÉ S2.03
+
+## 1. Gestion des services : systemd
+
+* Consultez le manuel de la commande systemctl : ```man systemctl ```
+
+* Affichez la liste des services démarrés avec la commande : ```systemctl```
+
+* Vérifiez que le service sshd est démarré en faisant une connexion ssh sur votre propre machine : ```ssh 10.31.33.170  ```
+* Stoppez le service sshd :  ```systemctl stop sshd ```
+
+* Redémarrez le service sshd :  ```systemctl start sshd ```
+
+
+## 2. Serveur Web Apache
+### 2.1. Configuration de base
+
+* Installez le paquet apache2 :  ```sudo apt install apache2 ```
+
+* Vérifiez le bon démarrage du service apache2 : ```systemctl | grep apache2 ```
+
+* Explorez le contenu du répertoire /etc/apache2 : ```ls /etc/apache2```
+
+* Installation du paquet ACL : ```sudo apt installa acl ```
+
+* On donne l’accès à notre répertoire d’accueil avec la commande : ```sudo setfacl -R -m u : www-data:rX /home/iut ```
+
+*	On donne l’accès à public_html avec la commande : ```sudo setfacl -R -m u : www-data : rX /home/iut/public_html ```
+
+* On affecte les droits par défaut grâce a la commande : ```sudo setfacl -d -m u: www-data:rX /home/iut/public_html ```
+
+### 2.2. Les serveurs virtuels
+
+* Création d'un répertoire de travail mon_serveur : ``` mkdir mon_serveur```
+
+* Donnez les droits d'accès à ce répertoire pour l'utilisateur www-data : ```sudo```
+
+
