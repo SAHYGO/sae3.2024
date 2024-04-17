@@ -43,3 +43,17 @@
 * Rechargez la configuration d'apache avec systemctl : ``` systemctl reload apache2```
 
 
+Durant cette partie nous avons eu un souci avec la commande ``` ssh ```, qui retourner « Connection refused », donc nous avons relancer la session avec la commande ```systemctl restart ssh ```mais qui n’a pas fonctionner, donc nous avons utilisés la commande ```sudo apt-get –reinstall openssh-server```. Qui n’a toujours pas fonctionne non plus, donc nous avons finis par supprimer complètement openssh server avec la commande ```sudo apt-get purge openssh-server```, puis nous avons installés de nouveau avec la commande ```sudo apt-get install openssh-server```, qui a fini par marché 
+
+## 3. Serveur Web sécurisé https
+
+* Installez si nécessaire les paquets manquants : ```sudo apt-get install libssl-dev openssl ssl-cert ```
+
+* Créez le fichier de configuration du VirtualHost de votre serveur ssl en faisant une copie du fichier default-ssl.conf : ```sudo cp /etc/apache2/sites-available/default-ssl.conf /etc/apache2/sites-available/mon-serveur-ssl.conf```
+
+## 4. Langage de programmation PHP
+
+* Installation PHP : ```sudo apt-get install php```
+
+* Installtion libapache2-mod-php : ```sudo apt-get install libapache2-mod-php```
+
