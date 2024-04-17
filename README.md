@@ -30,6 +30,7 @@
 
 * On affecte les droits par défaut grâce a la commande : ```sudo setfacl -d -m u: www-data:rX /home/iut/public_html ```
 
+
 ### 2.2. Les serveurs virtuels
 
 * Création d'un répertoire de travail mon_serveur : ``` mkdir mon_serveur```
@@ -45,11 +46,13 @@
 
 Durant cette partie nous avons eu un souci avec la commande ``` ssh ```, qui retourner « Connection refused », donc nous avons relancer la session avec la commande ```systemctl restart ssh ```mais qui n’a pas fonctionner, donc nous avons utilisés la commande ```sudo apt-get –reinstall openssh-server```. Qui n’a toujours pas fonctionne non plus, donc nous avons finis par supprimer complètement openssh server avec la commande ```sudo apt-get purge openssh-server```, puis nous avons installés de nouveau avec la commande ```sudo apt-get install openssh-server```, qui a fini par marché 
 
+
 ## 3. Serveur Web sécurisé https
 
 * Installez si nécessaire les paquets manquants : ```sudo apt-get install libssl-dev openssl ssl-cert ```
 
 * Créez le fichier de configuration du VirtualHost de votre serveur ssl en faisant une copie du fichier default-ssl.conf : ```sudo cp /etc/apache2/sites-available/default-ssl.conf /etc/apache2/sites-available/mon-serveur-ssl.conf```
+
 
 ## 4. Langage de programmation PHP
 
@@ -63,3 +66,10 @@ Durant cette partie nous avons eu un souci avec la commande ``` ssh ```, qui ret
 * Intallation du paquet mysql-server : ```sudo apt-get install mysql-server```
 
 * Redémarrez le service mysql : ```sudo systemctl restart mysql ```
+
+
+## 6. Outil d'administration de bases de données phpMyAdmin
+
+* Installation de phpmyadmin : ``` sudo apt-get install phpmyadmin```
+
+* Redémarrez le service apache2 : ```sudo systemctl restart apache2 ```
