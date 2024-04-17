@@ -57,3 +57,9 @@ Durant cette partie nous avons eu un souci avec la commande ``` ssh ```, qui ret
 
 * Installtion libapache2-mod-php : ```sudo apt-get install libapache2-mod-php```
 
+
+## 5. Serveur de base de données MySQL
+
+* Intallation du paquet mysql-server : ```sudo apt-get install mysql-server```
+
+* Redémarrez le service mysql : ```sudo systemctl restart mysql ```
