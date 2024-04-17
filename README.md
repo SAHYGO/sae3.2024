@@ -7,6 +7,7 @@
 * Affichez la liste des services démarrés avec la commande : ```systemctl```
 
 * Vérifiez que le service sshd est démarré en faisant une connexion ssh sur votre propre machine : ```ssh 10.31.33.170  ```
+
 * Stoppez le service sshd :  ```systemctl stop sshd ```
 
 * Redémarrez le service sshd :  ```systemctl start sshd ```
@@ -33,6 +34,12 @@
 
 * Création d'un répertoire de travail mon_serveur : ``` mkdir mon_serveur```
 
-* Donnez les droits d'accès à ce répertoire pour l'utilisateur www-data : ```sudo```
+* Donnez les droits d'accès à ce répertoire pour l'utilisateur www-data : ```sudo -R -m u:www-data:rX ~/mon_serveur```
+
+* Copiez le fichier 000-default.conf en <nom_DNS_de_votre_VM>.conf : ```sudo cp 000-default.conf <nom_DNS_de_votre_VM>.conf```
+
+* Activer le site : ``` a2ensite <nom_DNS_de_votre_VM>```
+
+* Rechargez la configuration d'apache avec systemctl : ``` systemctl reload apache2```
 
 
