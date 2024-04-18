@@ -73,3 +73,24 @@ Durant cette partie nous avons eu un souci avec la commande ``` ssh ```, qui ret
 * Installation de phpmyadmin : ``` sudo apt-get install phpmyadmin```
 
 * Redémarrez le service apache2 : ```sudo systemctl restart apache2 ```
+
+
+## 7. Installation de la plateforme collaborative MediaWiki
+
+* Installation du paquet unzip : ```sudo apt-get install unzip```
+
+* Extraire le paquet du logiciel MediaWiki dans le répertoire /home/iut/mon_serveur : ```wget https://releases.wikimedia.org/mediawiki/1.41/mediawiki-1.41.1.zip ```
+
+* Se connecter à mysql : ```sudo mysql```
+
+* Configuration de la base de données MariaDB/MySQL :
+    - ```CREATE DATABASE my_wiki;``` 
+    - ```CREATE USER 'wikiuser'@'localhost' IDENTIFIED BY 'database_password';``` 
+    - ```GRANT ALL PRIVILEGES ON my_wiki.* TO 'wikiuser'@'localhost' WITH GRANT OPTION;```
+
+* Installation d'extension PHP manquant : ```sudo apt-get install  php-intl```
+
+* Redémarrage de apache2 : ```sudo systemctl restart apache2```
+
+
+J'ai pas reussi à finir ma configuration car je ne connais pas le mot de passe de l'utilisateur root, 'iutinfo' ne marche pas .
