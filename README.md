@@ -92,14 +92,3 @@ Durant cette partie nous avons eu un souci avec la commande ``` ssh ```, qui ret
 
 * Redémarrage de apache2 : ```sudo systemctl restart apache2```
 
-<<<<<<< HEAD
-=======
-* Exécutez le script d'installation de MediaWiki : [https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Config_script](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Config_script)
-
-* Terminez l'installation et vérifiez le bon fonctionnement en accédant à l'URL de votre machine virtuelle : [https://<nom_DNS_de_votre_VM>.ad-urca.univ-reims.fr](https://<nom_DNS_de_votre_VM>.ad-urca.univ-reims.fr)
-
-
-
-
-
->>>>>>> 60df9fff39debcee773bdf16a5a39ccedf504196
