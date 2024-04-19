@@ -1,0 +1,10 @@
+[virt-viewer]
+type=vnc
+title=Ubuntu Server 22.04 
+host=one-dell2
+port=12249
+proxy=http://one-frontend:29876?token=wg53m2w8ac6pq0h85duo
+fullscreen=0
+toggle-fullscreen=shift+f11
+release-cursor=shift+f12
+secure-attention=ctrl+alt+end
